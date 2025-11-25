@@ -79,9 +79,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ab376c4529ffb14b993f9ab87fc3f03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TopDownCarController
-  driftFactor: 0.94
+  driftFactor: 0.95
   accelerationFactor: 30
-  turnFactor: 4.5
+  turnFactor: 3.5
   maxSpeed: 15
 --- !u!114 &4507938870434883953
 MonoBehaviour:
